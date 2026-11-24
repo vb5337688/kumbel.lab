@@ -1,4 +1,3 @@
-import 'dart:io';
 
 void main() {
   int M = 3;
@@ -11,7 +10,6 @@ void main() {
     [9, 10, 11, 12]
   ];
 
-  // Вывод K-й строки
   for (int j = 0; j < N; j++) {
     print(a[K - 1][j]);
   }
